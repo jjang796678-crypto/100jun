@@ -1,5 +1,4 @@
 import java.util.Scanner;
-import java.util.stream.IntStream;
 
 public class Turret {
     public static void main (String[] args) {
@@ -20,13 +19,12 @@ public class Turret {
 
             double d = Math.sqrt((x2-x1)*(x2-x1) + (y2-y1)*(y2-y1));
             double D = d*d;
-            Integer LMinus = (r1 - r2) * (r1 - r2);
-            Integer LPlus = (r1 + r2) * (r1 + r2);
+            int LMinus = (r1 - r2) * (r1 - r2);
+            int LPlus = (r1 + r2) * (r1 + r2);
 
 //            if (IntStream.of(x1,x2,y1,y2).allMatch(n -> Math.abs(n) <= 10000)
 //                    && IntStream.of(r1,r2).allMatch(n -> 1 <= n && n <= 10000)) {
 //            }
-
 
             if ( d == 0 && r1.equals(r2) ) {
                 System.out.println(-1);
